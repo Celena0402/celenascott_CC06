@@ -1,0 +1,140 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: rgb(247, 204, 223);
+}
+header{
+    display: inline-flexbox;
+    text-align: center;
+    font-size: larger;
+    padding: 15px;
+    font-style: arial;  
+}
+.personal-info {
+    display:  flex;
+    align-items: center;
+    background: #d0afcf;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 
+    rgba( green, blue, alpha);
+    margin-bottom: 20px;
+    text-decoration-color: white;    
+}
+.personal-info p{
+     margin: 4px 0;
+}
+.profile-pic{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 0%;
+    object-fit: 20px;
+    margin-right: 20px;
+    border: 2px snow; 
+}
+.education {
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 6px
+    rgba(red, green, blue, alpha);
+    margin-bottom: 20px;
+}
+.school-year h3{
+    margin-top: 0;
+    padding-bottom: 6px;
+}
+.subjects{
+    margin: 10px 0 0 20px;
+}
+.year{
+    margin-top: 12px;
+}
+.profile.nav {
+    display: inline-flex;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000; 
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 
+    rgba( green, blue, alpha);
+    margin-bottom: 20px; 
+}
+nav{
+  display: flex;
+  justify-content: space-around;
+  background: rgb(234, 155, 197);
+  position: sticky;
+  top: 0;
+  margin: 0;
+  padding: 20px;
+  flex-wrap: wrap;
+  border-radius: 0;  
+}
+nav a{
+  color: rgb(33, 17, 17);
+  font-weight: 600;
+  transition: 0.2s;
+  padding: 30px;
+  text-decoration: none;
+  gap: 10px;
+}
+nav a:hover {
+    color: purple;
+}
+h1{
+    display: inline-flexbox;
+    text-align: center;
+    font-size: larger;
+    align-items: center;
+    background: rgb(234, 155, 197);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 6px 
+    rgba( green, blue, alpha);
+    margin-bottom: 20px;
+    font-style: arial;  
+
+}
+.profile{
+    display: inline-flexbox;
+    background:  #d0afcf;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 
+    rgba( green, blue, alpha);
+    margin-bottom: 20px;
+    text-decoration-color: white;   
+}
+.hobbies{
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 6px
+    rgba(red, green, blue, alpha);
+    margin-bottom: 20px;
+
+}
+.dp{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 0%;
+    object-fit: 20px;
+    margin-right: 20px;
+    border: 2px snow; 
+}
+.info{
+     display: flow-root;
+    background: #d0afcf;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 
+    rgba( green, blue, alpha);
+    margin-bottom: 20px;
+    text-decoration-color: white;  
+}
+
